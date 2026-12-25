@@ -5,10 +5,10 @@
 <circle cx="320" cy="118" r="44" fill="none" stroke="#c98a4b" stroke-width="2"/>
 <path d="M292 128c14-26 42-26 56 0-14 10-42 10-56 0Z" fill="none" stroke="#c98a4b" stroke-width="2.4"/>
 <path d="M320 96v44M306 104c6 10 6 24 0 34M334 104c-6 10-6 24 0 34" stroke="#c98a4b" stroke-width="1.6" fill="none"/>
-<text x="320" y="208" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="34" letter-spacing="6" fill="#f6f0e6">SAFFRON HOUSE</text>
-<text x="320" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="15" letter-spacing="8" fill="#c98a4b">KITCHEN · EST. MMXXVI</text>
+<text x="320" y="208" text-anchor="middle" font-family="Cairo,Tajawal,sans-serif" font-size="34" letter-spacing="6" fill="#f6f0e6">SAFFRON HOUSE</text>
+<text x="320" y="240" text-anchor="middle" font-family="Cairo,Tajawal,sans-serif" font-size="15" letter-spacing="8" fill="#c98a4b">KITCHEN · EST. MMXXVI</text>
 <line x1="180" y1="272" x2="460" y2="272" stroke="#b87333" stroke-width="1.4"/>
-<g font-family="Georgia,serif" fill="#f6f0e6">
+<g font-family="Cairo,Tajawal,sans-serif" fill="#f6f0e6">
 <text x="96" y="330" font-size="21">Charred Aubergine</text><text x="544" y="330" font-size="19" fill="#c98a4b" text-anchor="end">42</text>
 <text x="96" y="358" font-size="14.5" fill="#b9ac99">smoked yogurt, herb oil, warm flatbread</text>
 <text x="96" y="412" font-size="21">Saffron Rice &amp; Lamb</text><text x="544" y="412" font-size="19" fill="#c98a4b" text-anchor="end">88</text>
@@ -22,6 +22,6 @@
 <line x1="392" y1="324" x2="500" y2="324"/><line x1="372" y1="406" x2="500" y2="406"/>
 <line x1="452" y1="488" x2="500" y2="488"/><line x1="424" y1="570" x2="500" y2="570"/>
 </g>
-<text x="320" y="688" text-anchor="middle" font-family="'Segoe Script','Brush Script MT',cursive" font-size="34" fill="#c98a4b">Saffron House</text>
-<text x="320" y="724" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" letter-spacing="4" fill="#8d7f6b">ILLUSTRATIVE SAMPLE MENU</text>
+<text x="320" y="688" text-anchor="middle" font-family="Cairo,Tajawal,sans-serif" font-size="34" fill="#c98a4b">Saffron House</text>
+<text x="320" y="724" text-anchor="middle" font-family="Cairo,Tajawal,sans-serif" font-size="12.5" letter-spacing="4" fill="#8d7f6b">ILLUSTRATIVE SAMPLE MENU</text>
 </svg>

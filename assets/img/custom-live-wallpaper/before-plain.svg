@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 740" width="360" height="740" role="img">
-<defs><linearGradient id="bg" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
-<clipPath id="scr"><rect x="14" y="14" width="332" height="712" rx="42"/></clipPath></defs>
-<rect x="4" y="4" width="352" height="732" rx="52" fill="#0a0820"/>
-<rect x="4" y="4" width="352" height="732" rx="52" fill="none" stroke="#4c4390" stroke-width="3"/>
-<g clip-path="url(#scr)"><rect x="14" y="14" width="332" height="712" fill="url(#bg)"/><text x="180" y="170" text-anchor="middle" font-family="Rubik,Arial,sans-serif" font-size="64" font-weight="700" fill="#cbd5e1">9:41</text><g fill="#475569"><rect x="60" y="560" width="52" height="52" rx="14"/><rect x="154" y="560" width="52" height="52" rx="14"/><rect x="248" y="560" width="52" height="52" rx="14"/><rect x="60" y="640" width="52" height="52" rx="14"/><rect x="154" y="640" width="52" height="52" rx="14"/><rect x="248" y="640" width="52" height="52" rx="14"/></g></g>
-<rect x="138" y="26" width="84" height="20" rx="10" fill="#0a0820"/>
-</svg>
