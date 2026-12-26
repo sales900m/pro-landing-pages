@@ -9,11 +9,11 @@
 <link rel="alternate" hreflang="ar" href="https://sales900m.github.io/pro-landing-pages/services/ebook-creation/">
 <link rel="alternate" hreflang="en" href="https://sales900m.github.io/pro-landing-pages/services/ebook-creation/en/">
 <link rel="alternate" hreflang="x-default" href="https://sales900m.github.io/pro-landing-pages/services/ebook-creation/">
-<meta property="og:type" content="website">
+<meta property="og:type" content="website"><meta property="og:site_name" content="المتجر والخدمات">
 <meta property="og:title" content="إنشاء كتب إلكترونية مختلفة الأنواع 50 صفحة بـ199$ | رفّ المؤلف">
 <meta property="og:description" content="خدمة إنشاء كتب إلكترونية مختلفة الأنواع مقابل 199 دولارًا: كتب طبخ وأطفال وأعمال وصحة وروايات وتعليم، كتاب كامل من 50 صفحة بغلاف مصمم وملفي PDF للطباعة والقراءة.">
 <meta property="og:url" content="https://sales900m.github.io/pro-landing-pages/services/ebook-creation/">
-<meta property="og:image" content="https://sales900m.github.io/pro-landing-pages/assets/img/ebook-creation/og-ar.png">
+<meta property="og:image" content="https://sales900m.github.io/pro-landing-pages/assets/img/ebook-creation/og-ar.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="إنشاء كتب إلكترونية مختلفة الأنواع 50 صفحة بـ199$ | رفّ المؤلف">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,8 +22,8 @@
 <meta name="twitter:image" content="https://sales900m.github.io/pro-landing-pages/assets/img/ebook-creation/og-ar.png">
 <meta name="theme-color" content="#14213d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314213d'/%3E%3Crect x='14' y='12' width='9' height='40' rx='2' fill='%23e4572e'/%3E%3Crect x='27' y='8' width='9' height='44' rx='2' fill='%23f0b740'/%3E%3Crect x='40' y='15' width='9' height='37' rx='2' fill='%230e7c5b'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;family=Tajawal:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;family=Tajawal:wght@400;500;700;800;900&amp;family=Noto+Naskh+Arabic:wght@600;700&amp;family=Baloo+Bhaijaan+2:wght@700;800&amp;family=Handjet:wght@700;800&amp;family=Rubik:wght@700;800&amp;family=Amiri:wght@400;700&amp;family=Kufam:wght@800&amp;family=Aref+Ruqaa:wght@700&amp;display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 input[type=hidden]{display:none!important}
@@ -165,6 +165,301 @@ footer p{margin:4px 0}
  .btn{padding:12px 24px;font-size:16.5px;min-height:52px}
  .hero-points{margin-top:10px}
 }
+
+/* ===== art-pilot art integration ===== */
+.art-cover{position:relative;overflow:hidden;border-radius:8px 14px 14px 8px;container-type:inline-size;isolation:isolate;background:#141021}
+[dir=ltr] .art-cover{border-radius:14px 8px 8px 14px}
+.art-cover>img{width:100%;height:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.art-cover::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:5.5%;z-index:3;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(255,255,255,.16) 55%,rgba(0,0,0,.28));pointer-events:none}
+[dir=ltr] .art-cover::before{background:linear-gradient(270deg,rgba(0,0,0,.42),rgba(255,255,255,.16) 55%,rgba(0,0,0,.28))}
+.art-cover__shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,6,18,.62) 0%,rgba(8,6,18,.18) 34%,transparent 52%,transparent 70%,rgba(8,6,18,.55) 100%)}
+.art-cover--light .art-cover__shade{background:linear-gradient(180deg,rgba(255,252,244,.78) 0%,rgba(255,252,244,.28) 30%,transparent 48%,transparent 76%,rgba(255,252,244,.55) 100%)}
+.art-cover--novel .art-cover__shade{background:linear-gradient(180deg,rgba(6,10,26,.72) 0%,rgba(6,10,26,.30) 38%,transparent 56%,transparent 68%,rgba(6,10,26,.68) 100%)}
+.art-cover__text{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:8.5% 11% 7%;color:#fff}
+.art-cover--light .art-cover__text{color:#22301c}
+.art-cover__kicker{font-family:'Tajawal',sans-serif;font-weight:800;font-size:clamp(11px,4.4cqw,16px);letter-spacing:.14em;line-height:1.5;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.art-cover--light .art-cover__kicker{text-shadow:none;color:#a34a2c}
+.art-cover__rule{width:34%;height:2px;margin:3.2% 0;background:currentColor;opacity:.75;border-radius:2px}
+.art-cover__title{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(19px,11.5cqw,42px);line-height:1.28;text-shadow:0 2px 16px rgba(0,0,0,.55)}
+.art-cover--light .art-cover__title{text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.art-cover__author{margin-top:auto;font-family:'Tajawal',sans-serif;font-weight:700;font-size:clamp(11px,4.8cqw,17px);line-height:1.55;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.art-cover--light .art-cover__author{text-shadow:nonebackground:rgba(255,252,244,.88);padding:.15em .85em;border-radius:99px}
+.art-photo{display:block;width:100%;height:auto;object-fit:cover}
+
+.cover-card .art-cover{box-shadow:0 14px 28px rgba(20,33,61,.28)}
+.art-hero-books{display:flex;justify-content:center;align-items:flex-end;padding:10px 4px 2px}
+.art-hero-books .art-cover{width:32%;flex:none;box-shadow:0 22px 40px rgba(20,33,61,.32)}
+.art-hero-books .art-cover:nth-child(1){transform:rotate(-5deg) translateY(10px);z-index:1}
+.art-hero-books .art-cover:nth-child(2){width:37%;z-index:2;margin-inline:-1.2%}
+.art-hero-books .art-cover:nth-child(3){transform:rotate(5deg) translateY(10px);z-index:1}
+.honey .art-cover{width:212px;flex:none;box-shadow:0 10px 20px rgba(59,36,18,.35)}
+.honey .art-cover__kicker{display:none}
+.honey .art-cover__title{font-size:19px}
+.honey .art-cover__author{font-size:11.5px}
+
+
+/* ===== art-pilot-v2 repairs ===== */
+
+.art-hero-books{padding:14px 4px 20px}
+.hero-img .caption{position:relative;z-index:3;margin-top:4px}
+.cov-cookbook .art-cover__shade{background:linear-gradient(180deg,transparent 46%,rgba(10,6,2,.34) 68%,rgba(10,6,2,.86) 100%)}
+.cov-cookbook .art-cover__text{justify-content:flex-end;align-items:flex-start;text-align:start;padding:7% 9%}
+.cov-cookbook .art-cover__kicker{color:#f0c46a;letter-spacing:.22em}
+.cov-cookbook .art-cover__rule{width:18%;background:#f0c46a}
+.cov-cookbook .art-cover__title{font-size:clamp(18px,13cqw,48px)}
+.cov-cookbook .art-cover__author{margin-top:3%;background:#f7ead2;color:#3b2412;padding:.22em .9em;border-radius:99px;text-shadow:none;font-weight:800}
+.cov-kids .art-cover__shade{background:linear-gradient(180deg,rgba(10,14,54,.55),transparent 42%,transparent 72%,rgba(10,14,54,.62))}
+.cov-kids .art-cover__kicker{background:#f6b73c;color:#33204d;padding:.18em 1em;border-radius:99px;text-shadow:none;transform:rotate(-2deg)}
+.cov-kids .art-cover__rule{display:none}
+.cov-kids .art-cover__title{margin-top:4%;font-size:clamp(20px,12cqw,44px);text-shadow:0 3px 0 rgba(51,32,77,.55),0 8px 22px rgba(0,0,0,.5)}
+.cov-kids .art-cover__author{background:rgba(16,20,64,.82);padding:.25em 1em;border-radius:99px}
+.cov-business .art-cover__text{align-items:flex-start;text-align:start;padding:9% 10% 8% 13%}
+[dir=ltr] .cov-business .art-cover__text{padding:9% 13% 8% 10%}
+.cov-business .art-cover__text::before{content:"";position:absolute;inset-block:9% 8%;inset-inline-start:7%;width:3px;background:linear-gradient(180deg,#f0c46a,transparent);border-radius:3px}
+.cov-business .art-cover__kicker{color:#f0c46a}
+.cov-business .art-cover__rule{display:none}
+.cov-business .art-cover__title{margin-top:3%;font-size:clamp(24px,14.5cqw,52px);line-height:1.18}
+.cov-business .art-cover__author{border-top:1.5px solid rgba(240,196,106,.65);padding-top:.5em}
+.cov-health .art-cover__text{align-items:flex-start;text-align:start}
+.cov-health .art-cover__kicker{background:#1e6b3a;color:#fff;padding:.2em 1em;border-radius:99px;text-shadow:none}
+.cov-health .art-cover__rule{width:16%;background:#1e6b3a}
+.cov-health .art-cover__title{color:#173d22;font-size:clamp(22px,13cqw,48px)}
+.cov-health .art-cover__author{background:#173d22;color:#eaf5e4;padding:.3em 1em;border-radius:8px;text-shadow:none}
+.cov-novel .art-cover__text{padding-top:13%}
+.cov-novel .art-cover__kicker{letter-spacing:.42em;font-weight:700}
+.cov-novel .art-cover__rule{width:22%;height:1px}
+.cov-novel .art-cover__title{font-weight:800;font-size:clamp(20px,11.5cqw,42px);line-height:1.45}
+.cov-novel .art-cover__author{letter-spacing:.3em;font-size:clamp(10px,4cqw,14px)}
+.cov-learning .art-cover__shade{background:linear-gradient(180deg,rgba(8,10,28,.5),transparent 34%,transparent 58%,rgba(8,10,28,.85) 100%)}
+.cov-learning .art-cover__text{justify-content:flex-end;padding-bottom:9%}
+.cov-learning .art-cover__kicker{position:absolute;top:7%;inset-inline:0;color:#ffd97a}
+.cov-learning .art-cover__rule{width:14%;background:#ffd97a;margin-inline:auto}
+.cov-learning .art-cover__title{font-size:clamp(24px,14cqw,50px)}
+.cov-learning .art-cover__author{margin-top:2.5%}
+.cov-honey .art-cover__shade{background:linear-gradient(180deg,transparent 52%,rgba(24,12,2,.85) 100%)}
+.cov-honey .art-cover__text{justify-content:flex-end;padding-bottom:9%}
+.cov-honey .art-cover__rule{display:none}
+.cov-honey .art-cover__title{font-size:16px;white-space:nowrap}
+.cov-honey .art-cover__author{font-size:10.5px;white-space:nowrap;margin-top:2%;background:#f7ead2;color:#3b2412;padding:.15em .8em;border-radius:99px;text-shadow:none}
+@media(max-width:700px){
+ .hero .wrap{display:flex;flex-direction:column;gap:14px}
+ .hero-text{display:contents}
+ .hero .eyebrow{order:1;margin:0}
+ .hero h1{order:2;margin:0}
+ .hero-img{order:3;width:100%}
+ .hero .lead{order:4;margin:0}
+ .hero .price-row{order:5}
+ .hero .hero-points{order:6;margin:0}
+ .art-hero-books{max-width:350px;margin-inline:auto;padding-top:6px}
+}
+
+
+/* v3 crop differentiation hero vs card */
+.art-hero-books .cov-cookbook>img{object-position:15% 85%;transform:scale(1.3)}
+.art-hero-books .cov-novel>img{object-position:85% 15%;transform:scale(1.3)}
+.art-hero-books .cov-business>img{object-position:50% 90%;transform:scale(1.3)}
+
+/* ===== font-variety pilot: each book its own typeface & composition =====
+   Page UI stays Cairo/Tajawal; only book covers + spread titles use book fonts. */
+body.ar .cov-cookbook,body.ar .spread-recipe{--book-font:'Noto Naskh Arabic',serif}
+body.ar .cov-kids,body.ar .spread-kids{--book-font:'Baloo Bhaijaan 2',sans-serif}
+body.ar .cov-business,body.ar .spread-biz{--book-font:'Handjet',sans-serif}
+body.ar .cov-health{--book-font:'Rubik',sans-serif}
+body.ar .cov-novel{--book-font:'Amiri',serif}
+body.ar .cov-learning,body.ar .spread-toc{--book-font:'Kufam',sans-serif}
+body.ar .cov-honey{--book-font:'Aref Ruqaa',serif}
+body.en .cov-cookbook,body.en .spread-recipe{--book-font:'Playfair Display',serif}
+body.en .cov-kids,body.en .spread-kids{--book-font:'Fredoka',sans-serif}
+body.en .cov-business,body.en .spread-biz{--book-font:'Space Grotesk',sans-serif}
+body.en .cov-health{--book-font:'Barlow Condensed',sans-serif}
+body.en .cov-novel{--book-font:'Cormorant Garamond',serif}
+body.en .cov-learning,body.en .spread-toc{--book-font:'Bricolage Grotesque',sans-serif}
+body.en .cov-honey{--book-font:'Marcellus',serif}
+.art-cover__kicker,.art-cover__title,.art-cover__author{font-family:var(--book-font)}
+body.ar .art-cover__kicker,body.ar .art-cover__author,body.ar .art-cover__title{letter-spacing:0}
+
+/* 1 cookbook — elegant editorial: bottom-start block, gold masthead ornament, cream author pill */
+.cov-cookbook .art-cover__text::before{content:"✦ ✦ ✦";position:absolute;top:5%;inset-inline:0;text-align:center;
+ color:#f0c46a;font-size:3.4cqw;letter-spacing:.7em;text-shadow:0 1px 10px rgba(0,0,0,.65)}
+.cov-cookbook .art-cover__kicker{font-weight:600;align-self:flex-start;background:rgba(20,12,4,.58);padding:.18em .75em;border-radius:2px}
+body.en .cov-cookbook .art-cover__kicker{letter-spacing:.3em;text-transform:uppercase}
+.cov-cookbook .art-cover__rule{width:24%;height:1px;background:#f0c46a}
+body.ar .cov-cookbook .art-cover__title{font-weight:700;font-size:clamp(22px,13.5cqw,50px);line-height:1.5}
+body.en .cov-cookbook .art-cover__title{font-weight:800;font-size:clamp(20px,11.5cqw,44px);line-height:1.12}
+body.en .cov-cookbook .art-cover__author{font-style:italic;font-weight:600}
+
+/* 2 kids — playful: tilted title, opposite-tilt badge, dashed star seal, layered shadow */
+.cov-kids .art-cover__text::before{content:"✦";position:absolute;top:5.5%;inset-inline-end:6.5%;width:11.5cqw;height:11.5cqw;
+ border:2px dashed #f6b73c;border-radius:50%;display:grid;place-items:center;color:#ffd97a;font-size:5.2cqw;
+ background:rgba(16,20,64,.38);transform:rotate(12deg)}
+.cov-kids .art-cover__kicker{transform:rotate(2deg);font-weight:700}
+body.en .cov-kids .art-cover__kicker{letter-spacing:.08em;text-transform:uppercase}
+body.ar .cov-kids .art-cover__title{font-weight:800;font-size:clamp(21px,13cqw,48px);line-height:1.3}
+body.en .cov-kids .art-cover__title{font-weight:600;font-size:clamp(21px,12.5cqw,46px);line-height:1.16}
+.cov-kids .art-cover__title{transform:rotate(-2.5deg);
+ text-shadow:2px 3px 0 rgba(184,58,74,.85),0 10px 24px rgba(0,0,0,.5)}
+.cov-kids .art-cover__author{transform:rotate(-1.5deg);font-weight:700}
+body.en .cov-kids .art-cover__author{font-weight:500}
+
+/* 3 business — geometric: side rule, square gold chip, faint grid, diamond mark */
+.cov-business .art-cover__shade{background-image:
+ linear-gradient(rgba(240,196,106,.10) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(240,196,106,.10) 1px,transparent 1px),
+ linear-gradient(180deg,rgba(6,12,28,.68) 0%,rgba(6,12,28,.22) 42%,transparent 58%,rgba(6,12,28,.62) 100%);
+ background-size:12cqw 12cqw,12cqw 12cqw,100% 100%}
+.cov-business .art-cover__text::before{content:"";position:absolute;bottom:17%;inset-inline-end:8.5%;
+ width:4.6cqw;height:4.6cqw;border:3px solid #f0c46a;transform:rotate(45deg)}
+.cov-business .art-cover__kicker{align-self:flex-start;background:#f0c46a;color:#0c1c38;
+ padding:.28em .85em;border-radius:2px;text-shadow:none;font-weight:700}
+body.en .cov-business .art-cover__kicker{letter-spacing:.12em;text-transform:uppercase;font-weight:700;font-size:clamp(10px,3.6cqw,14px);white-space:nowrap}
+body.ar .cov-business .art-cover__title{font-weight:800;font-size:clamp(28px,16.5cqw,60px);line-height:1.22}
+body.en .cov-business .art-cover__title{font-weight:700;font-size:clamp(23px,12.5cqw,48px);
+ line-height:1.1;text-transform:uppercase;letter-spacing:.01em}
+.cov-business .art-cover__author{font-weight:600}
+body.ar .cov-business .art-cover__author{font-weight:700}
+body.ar .cov-cookbook .art-cover__author{font-weight:700}
+
+/* 4 health — sporty: skewed type, diagonal slash stripes, skewed chips */
+.cov-health .art-cover__text::before{content:"";position:absolute;top:0;inset-inline-start:0;width:42%;height:2.4cqw;
+ background:repeating-linear-gradient(115deg,#1e6b3a 0 3cqw,transparent 3cqw 5.2cqw)}
+.cov-health .art-cover__kicker{transform:skewX(-8deg);font-weight:700}
+body.en .cov-health .art-cover__kicker{letter-spacing:.14em;text-transform:uppercase;font-style:italic}
+body.ar .cov-health .art-cover__title{font-weight:800;font-size:clamp(23px,13.5cqw,50px);line-height:1.3}
+body.en .cov-health .art-cover__title{font-weight:700;font-style:italic;text-transform:uppercase;
+ font-size:clamp(26px,14.5cqw,56px);line-height:.98;letter-spacing:.01em}
+.cov-health .art-cover__title{transform:skewX(-7deg);transform-origin:50% 50%}
+.cov-health .art-cover__author{transform:skewX(-8deg);font-weight:700}
+body.en .cov-health .art-cover__author{font-style:italic;font-size:clamp(12px,5cqw,19px);letter-spacing:.03em;white-space:nowrap}
+
+/* 5 novel — classic naskh/serif: hairline double frame, fleuron rule, calm spacing */
+.cov-novel::after{content:"";position:absolute;inset:4.5%;z-index:2;pointer-events:none;
+ border:1px solid rgba(240,220,170,.8);outline:1px solid rgba(240,220,170,.35);outline-offset:4px}
+.cov-novel .art-cover__text{padding-top:15%}
+.cov-novel .art-cover__kicker{font-weight:700}
+body.ar .cov-novel .art-cover__kicker{font-size:clamp(14px,5.4cqw,20px)}
+body.en .cov-novel .art-cover__kicker{letter-spacing:.42em;text-transform:uppercase;font-weight:600}
+.cov-novel .art-cover__rule{position:relative;width:32%;height:1px;background:rgba(240,220,170,.85);opacity:1}
+.cov-novel .art-cover__rule::after{content:"✦";position:absolute;top:50%;left:50%;
+ transform:translate(-50%,-52%);color:#f0dcaa;font-size:3.4cqw;line-height:1;
+ background:rgba(10,14,34,.55);padding:0 .35em;border-radius:99px}
+body.ar .cov-novel .art-cover__title{font-weight:700;font-size:clamp(22px,13.5cqw,50px);line-height:1.55}
+body.en .cov-novel .art-cover__title{font-weight:600;font-size:clamp(22px,13cqw,48px);line-height:1.16}
+body.ar .cov-novel .art-cover__author{font-weight:400;font-size:clamp(14px,5.6cqw,21px)}
+body.en .cov-novel .art-cover__author{font-weight:500;font-style:italic;letter-spacing:.3em;text-transform:uppercase}
+
+/* 6 learning — friendly: full-width top ribbon, rounded underline bar, white author chip */
+.cov-learning .art-cover__kicker{top:0;inset-inline:0;background:linear-gradient(90deg,#f0b740,#ffd97a);
+ color:#2c1e56;padding:2.6cqw 4cqw;font-weight:800;text-shadow:none}
+body.en .cov-learning .art-cover__kicker{letter-spacing:.14em;text-transform:uppercase}
+body.ar .cov-learning .art-cover__title{font-weight:800;font-size:clamp(24px,13cqw,48px);line-height:1.35}
+body.en .cov-learning .art-cover__title{font-weight:800;font-size:clamp(24px,12.5cqw,46px);line-height:1.1;letter-spacing:-.01em}
+.cov-learning .art-cover__rule{width:18%;height:1.7cqw;border-radius:99px;background:#ffd97a;opacity:1}
+.cov-learning .art-cover__title{background:#fff7e0;color:#2c1e56;padding:.14em .55em .22em;
+ border:2.5px solid #2c1e56;border-radius:4px 16px 4px 16px;transform:rotate(-1.4deg);
+ box-shadow:.14em .16em 0 #f0b740;text-shadow:none}
+.cov-learning .art-cover__author{background:rgba(255,255,255,.94);color:#2c1e56;
+ padding:.28em 1.05em;border-radius:99px;font-weight:800;text-shadow:none}
+body.en .cov-learning .art-cover__author{font-weight:700}
+
+/* 7 honey — luxurious: gold double frame, gold seal, gold author pill */
+.cov-honey::after{content:"";position:absolute;inset:5%;z-index:2;pointer-events:none;
+ border:2px solid rgba(217,185,106,.95);outline:1px solid rgba(217,185,106,.5);outline-offset:3px}
+.cov-honey .art-cover__text::before{content:"✦";position:absolute;top:8%;inset-inline-end:9%;
+ width:13cqw;height:13cqw;border-radius:50%;display:grid;place-items:center;color:#3b2412;font-size:6cqw;
+ background:radial-gradient(circle at 35% 30%,#ffe9a8,#d9a441 65%,#a8731c);
+ border:2px dashed rgba(59,36,18,.45);box-shadow:0 6px 16px rgba(0,0,0,.4)}
+body.ar .cov-honey .art-cover__title{font-weight:700}
+body.en .cov-honey .art-cover__title{font-weight:400;letter-spacing:.05em}
+.honey .cov-honey .art-cover__text{padding-inline:6%}
+.honey .cov-honey .art-cover__title{font-size:30px;line-height:1.45}
+.honey .cov-honey .art-cover__author{font-size:14px}
+body.en .honey .cov-honey .art-cover__author{font-size:13px;letter-spacing:.02em}
+body.en .honey .cov-honey .art-cover__title{font-size:28px}
+.cov-honey .art-cover__author{background:linear-gradient(180deg,#f7e3ac,#e3bc66);color:#3b2412;font-weight:700}
+body.en .cov-honey .art-cover__author{letter-spacing:.06em}
+
+/* ===== spread titles: book font over the baked spread artwork ===== */
+.zoom{position:relative;container-type:inline-size}
+.spread-title{position:absolute;z-index:2;pointer-events:none;font-family:var(--book-font);
+ line-height:1.28;display:flex;flex-direction:column;justify-content:center}
+.spread-title .st-kicker{display:block}
+.spread-title .st-name{display:block}
+.st-sub{font-weight:700}
+/* recipe spread — editorial panel + cream subheads */
+.st-recipe-main{top:48.2%;height:23.9%;background:linear-gradient(180deg,#4a2c0e,#633c13);
+ border:1px solid rgba(240,196,106,.7);border-radius:1.2cqw;color:#fff6e3;padding:1.4cqw 2.8cqw;gap:.4cqw}
+.st-recipe-main .st-kicker{color:#f0c46a;font-size:1.55cqw;font-weight:600}
+body.en .st-recipe-main .st-kicker{letter-spacing:.16em;text-transform:uppercase}
+body.ar .st-recipe-main .st-name{font-size:3.9cqw;font-weight:700;line-height:1.45}
+body.en .st-recipe-main .st-name{font-size:3.95cqw;font-weight:800;line-height:1.14;white-space:nowrap}
+[dir=rtl] .st-recipe-main{left:51.5%;right:1.4%;text-align:right}
+[dir=ltr] .st-recipe-main{left:1.4%;right:51.5%;text-align:left}
+.st-recipe-sub{background:#fffaf0;color:#6b4423;font-size:2.45cqw}
+[dir=rtl] .st-recipe-sub{text-align:right;left:20.5%;width:25%}
+[dir=ltr] .st-recipe-sub{text-align:left;left:53.5%;width:25%}
+.st-recipe-sub1{top:2.5%;height:7.4%}
+.st-recipe-sub2{top:52%;height:7.8%}
+body.en .st-recipe-main{height:21.5%}
+body.en .st-recipe-sub2{top:52.6%;height:5.7%}
+body.en .st-recipe-sub{font-weight:700}
+/* kids spread — playful tilted title + coloured activity heads */
+.st-kids-main{top:2.1%;height:15.1%;background:#fefdf5;color:#1d2a7a;font-weight:800;
+ font-size:3.5cqw;line-height:1.32;padding:.4cqw 1.2cqw;transform:rotate(-1.2deg);
+ border-bottom:.55cqw solid #f6b73c}
+body.en .st-kids-main{font-weight:600}
+[dir=rtl] .st-kids-main{left:56.5%;width:42%;text-align:right}
+[dir=ltr] .st-kids-main{left:1.8%;width:43%;text-align:left}
+.st-kids-sub{background:#fff;font-size:2cqw;padding:.2cqw .9cqw}
+body.en .st-kids-sub{font-weight:600}
+.st-kids-a{color:#c98a04;transform:rotate(-.8deg)}
+.st-kids-b{color:#0e9a6c;transform:rotate(.8deg)}
+.st-kids-c{color:#d93a4a;transform:rotate(-.8deg)}
+.st-kids-d{color:#d93a4a;transform:rotate(.8deg)}
+[dir=rtl] .st-kids-sub{text-align:right}
+[dir=ltr] .st-kids-sub{text-align:left}
+[dir=rtl] .st-kids-a{left:13.5%;width:31.5%;top:5.2%;height:5.8%}
+[dir=rtl] .st-kids-b{left:19.5%;width:25.5%;top:40.6%;height:6.4%;white-space:nowrap}
+[dir=rtl] .st-kids-c{left:69%;width:27.5%;top:66.9%;height:7.5%}
+[dir=rtl] .st-kids-d{left:28%;width:17%;top:85.6%;height:5.8%}
+[dir=ltr] .st-kids-a{left:54.5%;width:42.5%;top:5.2%;height:5.8%}
+[dir=ltr] .st-kids-b{left:54.5%;width:34%;top:41%;height:5.6%}
+[dir=ltr] .st-kids-c{left:3.5%;width:32%;top:66.6%;height:8.4%}
+[dir=ltr] .st-kids-d{left:54.5%;width:25%;top:85.6%;height:5.8%}
+/* business spread — geometric side rule + measured subheads */
+.st-biz-main{top:2.6%;height:15%;background:#fafcfe;color:#101f38;gap:.3cqw}
+.st-biz-main .st-kicker{color:#2f6fd0;font-size:1.5cqw;font-weight:700}
+body.en .st-biz-main .st-kicker{letter-spacing:.2em;text-transform:uppercase}
+body.ar .st-biz-main .st-name{font-size:4.7cqw;font-weight:800;line-height:1.24}
+body.en .st-biz-main .st-name{font-size:3.65cqw;font-weight:700;line-height:1.16}
+[dir=rtl] .st-biz-main{left:58%;width:39.2%;text-align:right;border-right:.45cqw solid #f0c46a;padding-right:1.7cqw}
+[dir=ltr] .st-biz-main{left:2.8%;width:43.5%;height:18.9%;text-align:left;border-left:.45cqw solid #f0c46a;padding-left:1.7cqw}
+.st-biz-sub{background:#fafcfe;color:#101f38;font-size:2.12cqw}
+[dir=rtl] .st-biz-sub{text-align:right}
+[dir=ltr] .st-biz-sub{text-align:left}
+[dir=rtl] .st-biz-chart{left:52.5%;width:44.5%;top:28.1%;height:7%;white-space:nowrap;font-size:1.98cqw}
+[dir=rtl] .st-biz-where{left:20.5%;width:25%;top:45.4%;height:6.4%;font-size:1.98cqw}
+[dir=rtl] .st-biz-table{left:16.8%;width:28.7%;top:66.3%;height:8.2%}
+[dir=ltr] .st-biz-chart{left:2.8%;width:43%;top:39%;height:10.8%;line-height:1.4}
+[dir=ltr] .st-biz-where{left:53%;width:39%;top:45.7%;height:6%;white-space:nowrap;font-size:1.95cqw}
+[dir=ltr] .st-biz-table{left:53.5%;width:29%;top:67.8%;height:5.4%}
+/* contents spread — friendly learning heads with gold underline */
+.st-toc-head{top:3.1%;height:10.7%;background:#fefdf7;color:#2b2118;font-weight:800;
+ font-size:3.55cqw;border-bottom:.35cqw solid #c9a24d}
+body.en .st-toc-head{font-weight:800}
+[dir=rtl] .st-toc-head{text-align:right}
+[dir=ltr] .st-toc-head{text-align:left}
+[dir=rtl] .st-toc-a{left:71.5%;width:24.5%}
+[dir=rtl] .st-toc-b{left:30.5%;width:15%}
+[dir=ltr] .st-toc-a{left:4.2%;width:20%}
+[dir=ltr] .st-toc-b{left:54.2%;width:28%}
+/* lightbox stage carries the same spread titles when zoomed */
+.lb-stage{position:relative;container-type:inline-size;line-height:0;flex:none;width:min(1400px,96vw,124.4vh)}
+.lb-stage img{width:100%;height:auto;max-width:none;max-height:none}
+.lb-stage .spread-title{line-height:1.28}
+
+/* repair-visual: touch target */
+a[href^='mailto:']{display:inline-flex;align-items:center;min-height:44px;padding:4px 6px}
+
 </style>
 <script type="application/ld+json">
 {
@@ -254,6 +549,7 @@ footer p{margin:4px 0}
  ]
 }
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://sales900m.github.io/pro-landing-pages/"}, {"@type": "ListItem", "position": 2, "name": "إنشاء كتب إلكترونية مختلفة الأنواع 50 صفحة بـ199$", "item": "https://sales900m.github.io/pro-landing-pages/services/ebook-creation/"}]}</script>
 </head>
 <body class="ar">
 <header class="top"><div class="wrap">
@@ -274,7 +570,7 @@ footer p{margin:4px 0}
 <ul class="hero-points"><li>50 صفحة بمقاس A4</li><li>6 أنواع كتب وأكثر</li><li>غلاف مصمم لنوع كتابك</li><li>نسختا PDF: طباعة وقراءة</li><li>جولتا تعديل</li><li>من 10 إلى 14 يوم عمل</li></ul>
 </div>
 <div class="hero-img">
-<img src="../../assets/img/ebook-creation/hero-books-ar.webp" width="1200" height="980" alt="موك أب ثلاثة كتب مصممة: رواية منارة آخر الليل وكتاب طبخ مائدة البيت وكتاب أعمال النمو الذكي">
+<div class="art-hero-books"><div class="art-cover art-cover--novel cov-novel"><img src="../../assets/artwork/ebook/cover-novel.webp" width="900" height="1350" alt="غلاف رواية «منارة آخر الليل»: زقاق قديم مبلل بالمطر عند الغسق وشخص وحيد يمشي نحو أضواء الميناء" fetchpriority="high"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">رواية</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">منارة آخر الليل</span><span class="art-cover__author">رواية أدبية</span></span></div><div class="art-cover cov-cookbook"><img src="../../assets/artwork/ebook/cover-cookbook.webp" width="900" height="1350" alt="غلاف كتاب «مائدة البيت»: مائدة شرقية فاخرة بمشويات وأطباق ملونة على خلفية داكنة وعنوان الغلاف فوقها"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">كتاب طبخ</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">مائدة البيت</span><span class="art-cover__author">وصفات عائلية مجرّبة</span></span></div><div class="art-cover cov-business"><img src="../../assets/artwork/ebook/cover-business.webp" width="900" height="1350" alt="غلاف كتاب «النمو الذكي»: سلّم ذهبي مضيء يصعد في سماء كحلية داكنة"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">أعمال وتسويق</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">النمو الذكي</span><span class="art-cover__author">دليل عملي لنمو مشروعك</span></span></div></div>
 <p class="caption">أغلفة من تصميمنا لأنواع مختلفة، أُعدّت نماذج توضيحية لعرض أسلوب العمل، وليست كتبًا منشورة للبيع.</p>
 </div>
 </div></div>
@@ -288,17 +584,17 @@ footer p{margin:4px 0}
 <section class="alt" id="gallery"><div class="wrap">
 <h2>معرض الأغلفة: ستة أنواع، ست هويات</h2>
 <p class="sub">كل غلاف أدناه صُمم من الصفر لنوعه: لاحظ اختلاف الخط واللاي آوت واللوحة اللونية من كتاب لآخر. هذه نماذج توضيحية من تصميمنا لعرض المستوى، وليست كتبًا منشورة أو مباعة.</p>
-<div class="grid"><figure class="cover-card"><img src="../../assets/img/ebook-creation/cover-cookbook-ar.webp" width="800" height="1131" loading="lazy" alt="مائدة البيت — كتاب طبخ"><figcaption><span class="tag">نموذج توضيحي</span><b>مائدة البيت — كتاب طبخ</b>هوية مطبخية دافئة وطبق مرسوم بطلًا للغلاف، وعنوان يقرأ من مصغّرة صغيرة.</figcaption></figure><figure class="cover-card"><img src="../../assets/img/ebook-creation/cover-kids-ar.webp" width="800" height="1131" loading="lazy" alt="مغامرات نونو في الفضاء — أطفال"><figcaption><span class="tag">نموذج توضيحي</span><b>مغامرات نونو في الفضاء — أطفال</b>سماء ليلية وشخصية محببة وصاروخ، وعنوان مرح بألوان صريحة وشارة عمر.</figcaption></figure><figure class="cover-card"><img src="../../assets/img/ebook-creation/cover-business-ar.webp" width="800" height="1131" loading="lazy" alt="النمو الذكي — أعمال وتسويق"><figcaption><span class="tag">نموذج توضيحي</span><b>النمو الذكي — أعمال وتسويق</b>كحلي واثق ورسم بياني صاعد، وخط عريض يوحي بالنتيجة قبل فتح الكتاب.</figcaption></figure><figure class="cover-card"><img src="../../assets/img/ebook-creation/cover-fitness-ar.webp" width="800" height="1131" loading="lazy" alt="لياقة كل يوم — صحة ولياقة"><figcaption><span class="tag">نموذج توضيحي</span><b>لياقة كل يوم — صحة ولياقة</b>قطر أخضر حيوي ودمبل مرسوم وخط نبض، وطاقة بصرية تناسب الموضوع.</figcaption></figure><figure class="cover-card"><img src="../../assets/img/ebook-creation/cover-novel-ar.webp" width="800" height="1131" loading="lazy" alt="منارة آخر الليل — رواية"><figcaption><span class="tag">نموذج توضيحي</span><b>منارة آخر الليل — رواية</b>غلاف أدبي ليلي بمنارة وقمر وبحر، وخط كتابي أنيق يليق بالحكاية.</figcaption></figure><figure class="cover-card"><img src="../../assets/img/ebook-creation/cover-learn-ar.webp" width="800" height="1131" loading="lazy" alt="تعلّم أسرع — تعليمي ومهارات"><figcaption><span class="tag">نموذج توضيحي</span><b>تعلّم أسرع — تعليمي ومهارات</b>أصفر متفائل وأشكال هندسية وكتاب مفتوح، ووضوح يناسب الطلاب والمهنيين.</figcaption></figure></div>
+<div class="grid"><figure class="cover-card"><div class="art-cover cov-cookbook"><img src="../../assets/artwork/ebook/cover-cookbook.webp" width="900" height="1350" loading="lazy" alt="غلاف كتاب «مائدة البيت»: مائدة شرقية فاخرة بمشويات وأطباق ملونة على خلفية داكنة وعنوان الغلاف فوقها"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">كتاب طبخ</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">مائدة البيت</span><span class="art-cover__author">وصفات عائلية مجرّبة</span></span></div><figcaption><span class="tag">نموذج توضيحي</span><b>مائدة البيت — كتاب طبخ</b>مائدة شرقية فاخرة بطلًا للغلاف بإضاءة دافئة، وعنوان يقرأ من مصغّرة صغيرة.</figcaption></figure><figure class="cover-card"><div class="art-cover cov-kids"><img src="../../assets/artwork/ebook/cover-kids.webp" width="900" height="1350" loading="lazy" alt="غلاف كتاب «مغامرات نونو في الفضاء»: رائد فضاء صغير وصاروخ وكواكب ملونة تحت قمر مضيء"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">كتاب أطفال</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">مغامرات نونو في الفضاء</span><span class="art-cover__author">قصة قبل النوم · ٥–٨ سنوات</span></span></div><figcaption><span class="tag">نموذج توضيحي</span><b>مغامرات نونو في الفضاء — أطفال</b>سماء ليلية وشخصية محببة وصاروخ، وعنوان مرح واضح فوق العمل الفني.</figcaption></figure><figure class="cover-card"><div class="art-cover cov-business"><img src="../../assets/artwork/ebook/cover-business.webp" width="900" height="1350" loading="lazy" alt="غلاف كتاب «النمو الذكي»: سلّم ذهبي مضيء يصعد في سماء كحلية داكنة"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">أعمال وتسويق</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">النمو الذكي</span><span class="art-cover__author">دليل عملي لنمو مشروعك</span></span></div><figcaption><span class="tag">نموذج توضيحي</span><b>النمو الذكي — أعمال وتسويق</b>كحلي واثق وسلّم ذهبي صاعد، وخط عريض يوحي بالنتيجة قبل فتح الكتاب.</figcaption></figure><figure class="cover-card"><div class="art-cover art-cover--light cov-health"><img src="../../assets/artwork/ebook/cover-health.webp" width="900" height="1350" loading="lazy" alt="غلاف كتاب «لياقة كل يوم»: وعاء طعام صحي ملون ودمبلان أخضران وبساط تمرين على طاولة فاتحة"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">صحة ولياقة</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">لياقة كل يوم</span><span class="art-cover__author">عادات صغيرة · نتائج كبيرة</span></span></div><figcaption><span class="tag">نموذج توضيحي</span><b>لياقة كل يوم — صحة ولياقة</b>فطور صحي ملون وأدوات تمرين بإضاءة نهارية، وطاقة بصرية تناسب الموضوع.</figcaption></figure><figure class="cover-card"><div class="art-cover art-cover--novel cov-novel"><img src="../../assets/artwork/ebook/cover-novel.webp" width="900" height="1350" loading="lazy" alt="غلاف رواية «منارة آخر الليل»: زقاق قديم مبلل بالمطر عند الغسق وشخص وحيد يمشي نحو أضواء الميناء"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">رواية</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">منارة آخر الليل</span><span class="art-cover__author">رواية أدبية</span></span></div><figcaption><span class="tag">نموذج توضيحي</span><b>منارة آخر الليل — رواية</b>غلاف أدبي ليلي لزقاق مبلل بالمطر عند الغسق، وخط أنيق يليق بالحكاية.</figcaption></figure><figure class="cover-card"><div class="art-cover cov-learning"><img src="../../assets/artwork/ebook/cover-learning.webp" width="900" height="1350" loading="lazy" alt="غلاف كتاب «تعلّم أسرع»: سلّم من كتب مكدسة يصعد نحو باب مضيء ومصباح متوهج"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">تعليمي ومهارات</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">تعلّم أسرع</span><span class="art-cover__author">مهارات دراسة وعمل</span></span></div><figcaption><span class="tag">نموذج توضيحي</span><b>تعلّم أسرع — تعليمي ومهارات</b>سلّم كتب يصعد نحو باب مضيء، ووضوح يناسب الطلاب والمهنيين.</figcaption></figure></div>
 <div class="honey">
-<img src="../../assets/img/ebook-creation/cover-honey.webp" width="900" height="1273" loading="lazy" alt="غلاف مثال قطرة عسل بقطرة ذهبية على خلفية بنية">
-<div><span class="tag">نموذج توضيحي</span><h3>ومثال سابع صغير: «قطرة عسل»</h3><p>غلاف قصة بهوية عسلية دافئة، واحد من أمثلة كثيرة ممكنة — نوع كتابك أنت هو ما يحدد الهوية، لا العكس.</p></div>
+<div class="art-cover cov-honey"><img src="../../assets/artwork/ebook/cover-honey.webp" width="900" height="1350" loading="lazy" alt="غلاف مثال قطرة عسل: برطمان عسل ذهبي وقطّارة عسل وشمع على خلفية بنية داكنة"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">مثال عميل</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">قطرة عسل</span><span class="art-cover__author">عسل طبيعي فاخر</span></span></div>
+<div><span class="tag">نموذج توضيحي</span><h3>ومثال سابع صغير: «قطرة عسل»</h3><p>برطمان عسل ومغرفة تقطر بهوية كهرمانية دافئة، واحد من أمثلة كثيرة ممكنة — نوع كتابك أنت هو ما يحدد الهوية، لا العكس.</p></div>
 </div>
 </div></section>
 
 <section id="inside"><div class="wrap">
 <h2>من الداخل: أربعة أنماط لاي آوت مختلفة</h2>
 <p class="sub">الغلاف يبيع الكتاب، والداخل يصنع سمعته. هذه صفحات مفتوحة من نماذجنا التوضيحية بأنماط ترتيب مختلفة بحسب نوع المحتوى.</p>
-<div class="grid"><figure class="spread"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-recipe-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: صفحة وصفة كاملة"><img src="../../assets/img/ebook-creation/spread-recipe-ar.webp" width="1400" height="990" loading="lazy" alt="صفحة وصفة كاملة"></button><figcaption><span class="tag">نموذج توضيحي</span><b>صفحة وصفة كاملة</b>صورة الطبق بطلًا للصفحة، ومكونات بقوائم تحقق، وخطوات مرقمة، وشريط بوقت التحضير والطهي وعدد الأشخاص، ونصيحة ختامية.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure><figure class="spread"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-kids-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: صفحة أنشطة أطفال"><img src="../../assets/img/ebook-creation/spread-kids-ar.webp" width="1400" height="990" loading="lazy" alt="صفحة أنشطة أطفال"></button><figcaption><span class="tag">نموذج توضيحي</span><b>صفحة أنشطة أطفال</b>متاهة، وعدّ نجوم مع خانة إجابة، ومطابقة أشكال، ومساحة رسم وتلوين — تعلّم باللعب داخل الكتاب نفسه.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure><figure class="spread"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-biz-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: فصل أعمال بإنفوجرافيك"><img src="../../assets/img/ebook-creation/spread-biz-ar.webp" width="1400" height="990" loading="lazy" alt="فصل أعمال بإنفوجرافيك"></button><figcaption><span class="tag">نموذج توضيحي</span><b>فصل أعمال بإنفوجرافيك</b>بطاقات مؤشرات، ورسم بياني أعمدة، ورسم دائري، وجدول متابعة أسبوعي، واقتباس مميز. الأرقام في النموذج توضيحية لشكل العرض.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure><figure class="spread"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-toc-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: فهرس ومقدمة"><img src="../../assets/img/ebook-creation/spread-toc-ar.webp" width="1400" height="990" loading="lazy" alt="فهرس ومقدمة"></button><figcaption><span class="tag">نموذج توضيحي</span><b>فهرس ومقدمة</b>فهرس بنقاط إرشادية وأرقام صفحات دقيقة، ومقدمة بحرف استهلالي كبير واقتباس مميز وزخارف هادئة.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure></div>
+<div class="grid"><figure class="spread spread-recipe"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-recipe-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: صفحة وصفة كاملة"><img src="../../assets/img/ebook-creation/spread-recipe-ar.webp" width="1400" height="990" loading="lazy" alt="صفحة وصفة كاملة"><span class="spread-title st-recipe-main" aria-hidden="true"><span class="st-kicker">الفصل الثالث · أطباق رئيسية</span><span class="st-name">شوربة العدس الذهبية</span></span><span class="spread-title st-sub st-recipe-sub st-recipe-sub1" aria-hidden="true">المكونات</span><span class="spread-title st-sub st-recipe-sub st-recipe-sub2" aria-hidden="true">طريقة التحضير</span></button><figcaption><span class="tag">نموذج توضيحي</span><b>صفحة وصفة كاملة</b>صورة شوربة العدس الفوتوغرافية بطلًا للصفحة، ومكونات بقوائم تحقق، وخطوات مرقمة، وشريط بوقت التحضير والطهي وعدد الأشخاص، ونصيحة ختامية.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure><figure class="spread spread-kids"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-kids-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: صفحة أنشطة أطفال"><img src="../../assets/img/ebook-creation/spread-kids-ar.webp" width="1400" height="990" loading="lazy" alt="صفحة أنشطة أطفال"><span class="spread-title st-kids-main" aria-hidden="true">ساعد نونو يصل إلى الصاروخ!</span><span class="spread-title st-sub st-kids-sub st-kids-a" aria-hidden="true">عدّ النجوم واكتب العدد</span><span class="spread-title st-sub st-kids-sub st-kids-b" aria-hidden="true">صِل كل شكل بمثله</span><span class="spread-title st-sub st-kids-sub st-kids-c" aria-hidden="true">ارسم كوكبك الخاص</span><span class="spread-title st-sub st-kids-sub st-kids-d" aria-hidden="true">لوّن الصاروخ</span></button><figcaption><span class="tag">نموذج توضيحي</span><b>صفحة أنشطة أطفال</b>مشهد فضائي مرسوم احترافيًا بطلًا للصفحة، وعدّ نجوم مع خانة إجابة، ومطابقة أشكال، ومساحة رسم وتلوين — تعلّم باللعب داخل الكتاب نفسه.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure><figure class="spread spread-biz"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-biz-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: فصل أعمال بإنفوجرافيك"><img src="../../assets/img/ebook-creation/spread-biz-ar.webp" width="1400" height="990" loading="lazy" alt="فصل أعمال بإنفوجرافيك"><span class="spread-title st-biz-main" aria-hidden="true"><span class="st-kicker">الفصل الخامس</span><span class="st-name">قياس ما يهم فعلًا</span></span><span class="spread-title st-sub st-biz-sub st-biz-chart" aria-hidden="true">نمو قائمة البريد عبر ستة أشهر (مثال توضيحي)</span><span class="spread-title st-sub st-biz-sub st-biz-where" aria-hidden="true">من أين يأتي عملاؤك؟</span><span class="spread-title st-sub st-biz-sub st-biz-table" aria-hidden="true">جدول المتابعة الأسبوعي</span></button><figcaption><span class="tag">نموذج توضيحي</span><b>فصل أعمال بإنفوجرافيك</b>بطاقات مؤشرات، ورسم بياني أعمدة، ورسم دائري، وجدول متابعة أسبوعي، واقتباس مميز. الأرقام في النموذج توضيحية لشكل العرض.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure><figure class="spread spread-toc"><button class="zoom" type="button" data-zoom="../../assets/img/ebook-creation/spread-toc-ar.webp" aria-label="كبّر الصورة لقراءة الصفحات: فهرس ومقدمة"><img src="../../assets/img/ebook-creation/spread-toc-ar.webp" width="1400" height="990" loading="lazy" alt="فهرس ومقدمة"><span class="spread-title st-toc-head st-toc-a" aria-hidden="true">المحتويات</span><span class="spread-title st-toc-head st-toc-b" aria-hidden="true">مقدمة</span></button><figcaption><span class="tag">نموذج توضيحي</span><b>فهرس ومقدمة</b>فهرس بنقاط إرشادية وأرقام صفحات دقيقة، ومقدمة بحرف استهلالي كبير واقتباس مميز وزخارف هادئة.<br><span class="zoom-hint">⤢ كبّر الصورة لقراءة الصفحات</span></figcaption></figure></div>
 </div></section>
 
 <section class="alt" id="anatomy"><div class="wrap">
@@ -372,15 +668,20 @@ footer p{margin:4px 0}
 <div class="sticky"><b><span data-price="ebook-creation">$199.00</span></b><span>كتاب 50 صفحة</span><a href="#order">اطلب الآن</a></div>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="صورة مكبرة">
 <button class="lb-close" type="button" aria-label="إغلاق">×</button>
-<img width="1400" height="990" alt="صفحة داخلية مكبرة من نموذج توضيحي">
+<div class="lb-stage" id="lbStage"><img width="1400" height="990" alt="صفحة داخلية مكبرة من نموذج توضيحي"></div>
 </div>
 <script>
 (function(){
- var lb=document.getElementById('lightbox'),im=lb.querySelector('img');
+ var lb=document.getElementById('lightbox'),im=lb.querySelector('img'),stage=document.getElementById('lbStage');
  function close(){lb.classList.remove('open');im.removeAttribute('src');}
  document.querySelectorAll('[data-zoom]').forEach(function(b){
   b.addEventListener('click',function(){im.src=b.getAttribute('data-zoom');
-   im.alt=b.querySelector('img').alt;lb.classList.add('open');lb.querySelector('.lb-close').focus();});
+   im.alt=b.querySelector('img').alt;
+   var fig=b.closest('figure');
+   stage.className='lb-stage'+(fig?' '+fig.className.replace('spread','').trim():'');
+   stage.querySelectorAll('.spread-title').forEach(function(t){t.remove();});
+   b.querySelectorAll('.spread-title').forEach(function(t){stage.appendChild(t.cloneNode(true));});
+   lb.classList.add('open');lb.querySelector('.lb-close').focus();});
  });
  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-close'))close();});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});

@@ -9,11 +9,11 @@
 <link rel="alternate" hreflang="ar" href="https://sales900m.github.io/pro-landing-pages/products/recipes-diet-books/">
 <link rel="alternate" hreflang="en" href="https://sales900m.github.io/pro-landing-pages/products/recipes-diet-books/en/">
 <link rel="alternate" hreflang="x-default" href="https://sales900m.github.io/pro-landing-pages/products/recipes-diet-books/">
-<meta property="og:type" content="product">
+<meta property="og:type" content="product"><meta property="og:site_name" content="Store & Services">
 <meta property="og:title" content="World Table — Global Recipes, Diet & Healthy Food Books">
 <meta property="og:description" content="World Table: 3 A4 PDF books (50+ pages each) in Arabic and English editions — global recipes, meal plans and healthy food, emailed within 24 hours for $14.99.">
 <meta property="og:url" content="https://sales900m.github.io/pro-landing-pages/products/recipes-diet-books/en/">
-<meta property="og:image" content="https://sales900m.github.io/pro-landing-pages/assets/img/recipes-diet-books/og-en.png">
+<meta property="og:image" content="https://sales900m.github.io/pro-landing-pages/assets/img/recipes-diet-books/og-en.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="World Table — Global Recipes, Diet & Healthy Food Books">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +24,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f7f0e1'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%235a6b2f' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23c25e3a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Oswald:wght@500;600;700&family=Pacifico&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 input[type=hidden]{display:none!important}
@@ -186,6 +186,135 @@ footer ul{list-style:none;margin:0;padding:0}
 .showcase .pair figure{flex:1 1 300px;min-width:0}
 .sample-tag{display:inline-block;background:#c25e3a;color:#fffaf0;font-weight:800;font-size:14.5px;
   padding:4px 16px;border-radius:999px;margin-bottom:12px}
+
+/* ===== art-pilot art integration ===== */
+.art-cover{position:relative;overflow:hidden;border-radius:8px 14px 14px 8px;container-type:inline-size;isolation:isolate;background:#141021}
+[dir=ltr] .art-cover{border-radius:14px 8px 8px 14px}
+.art-cover>img{width:100%;height:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.art-cover::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:5.5%;z-index:3;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(255,255,255,.16) 55%,rgba(0,0,0,.28));pointer-events:none}
+[dir=ltr] .art-cover::before{background:linear-gradient(270deg,rgba(0,0,0,.42),rgba(255,255,255,.16) 55%,rgba(0,0,0,.28))}
+.art-cover__shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,6,18,.62) 0%,rgba(8,6,18,.18) 34%,transparent 52%,transparent 70%,rgba(8,6,18,.55) 100%)}
+.art-cover--light .art-cover__shade{background:linear-gradient(180deg,rgba(255,252,244,.78) 0%,rgba(255,252,244,.28) 30%,transparent 48%,transparent 76%,rgba(255,252,244,.55) 100%)}
+.art-cover--novel .art-cover__shade{background:linear-gradient(180deg,rgba(6,10,26,.72) 0%,rgba(6,10,26,.30) 38%,transparent 56%,transparent 68%,rgba(6,10,26,.68) 100%)}
+.art-cover__text{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:8.5% 11% 7%;color:#fff}
+.art-cover--light .art-cover__text{color:#22301c}
+.art-cover__kicker{font-family:'Tajawal',sans-serif;font-weight:800;font-size:clamp(11px,4.4cqw,16px);letter-spacing:.14em;line-height:1.5;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.art-cover--light .art-cover__kicker{text-shadow:none;color:#a34a2c}
+.art-cover__rule{width:34%;height:2px;margin:3.2% 0;background:currentColor;opacity:.75;border-radius:2px}
+.art-cover__title{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(19px,11.5cqw,42px);line-height:1.28;text-shadow:0 2px 16px rgba(0,0,0,.55)}
+.art-cover--light .art-cover__title{text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.art-cover__author{margin-top:auto;font-family:'Tajawal',sans-serif;font-weight:700;font-size:clamp(11px,4.8cqw,17px);line-height:1.55;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.art-cover--light .art-cover__author{text-shadow:none;background:rgba(255,252,244,.88);padding:.15em .85em;border-radius:99px}
+.art-photo{display:block;width:100%;height:auto;object-fit:cover}
+
+.art-wide{width:100%;height:auto;display:block;object-fit:cover}
+.issue .covers .art-cover{flex:1 1 0;min-width:0;width:31%;border:5px solid #fffaf0;box-shadow:0 10px 24px rgba(43,33,24,.25);border-radius:4px}
+.issue .covers .art-cover>img{width:100%;flex:none;border:0}
+.book>.art-cover{border-radius:0}
+.cover>.art-cover{border-radius:0}
+.art-duo{display:grid;grid-template-columns:1.15fr 1fr;gap:14px;padding:16px;background:linear-gradient(160deg,#f7efe0,#efe3cd)}
+.art-duo figure{margin:0;background:#fdfaf2;padding:12px;box-shadow:0 16px 34px rgba(74,52,40,.25);border:6px solid #3a2a1e}
+.art-duo img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.print .mat img.art-print{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+@media(max-width:640px){.art-duo{grid-template-columns:1fr 1fr;gap:10px;padding:10px}.art-duo figure{padding:7px;border-width:4px}}
+
+
+/* ===== art-pilot-v2 repairs ===== */
+
+.cov-med .art-cover__author{background:rgba(20,38,16,.88);color:#f2f7e8;padding:.25em 1em;border-radius:99px;text-shadow:none}
+.cov-healthy .art-cover__shade{background:linear-gradient(180deg,rgba(255,252,244,.55),transparent 40%,transparent 78%,rgba(255,252,244,.5))}
+.cov-healthy .art-cover__text{align-items:flex-start;text-align:start;color:#173d22}
+.cov-healthy .art-cover__kicker{background:#1e6b3a;color:#fff;padding:.2em 1em;border-radius:99px;text-shadow:none}
+.cov-healthy .art-cover__rule{width:16%;background:#1e6b3a}
+.cov-healthy .art-cover__title{font-size:clamp(20px,12.5cqw,46px);text-shadow:0 1px 0 rgba(255,255,255,.75)}
+.cov-healthy .art-cover__text{padding-inline-start:15%}
+.cov-healthy .art-cover__title{max-width:84%}
+.cov-healthy .art-cover__author{background:#fffdf4;color:#173d22;padding:.25em 1em;border-radius:99px;text-shadow:none;box-shadow:0 4px 14px rgba(23,61,34,.25)}
+.cov-desserts .art-cover__shade{background:linear-gradient(180deg,rgba(26,13,2,.72),rgba(26,13,2,.25) 36%,transparent 55%,transparent 76%,rgba(26,13,2,.78))}
+.cov-desserts .art-cover__kicker{color:#f0c46a;letter-spacing:.26em}
+.cov-desserts .art-cover__rule{width:20%;background:#f0c46a}
+.cov-desserts .art-cover__title{font-size:clamp(21px,12.5cqw,46px)}
+.cov-desserts .art-cover__author{background:rgba(43,24,6,.88);padding:.25em 1em;border-radius:6px}
+.book>img.book-interior{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+img.framed-food{width:100%;aspect-ratio:7/5;object-fit:cover;display:block}
+
+/* ===== art-pilot-v3 repairs ===== */
+.cov-med-card>img{object-position:18% 50%}
+.cov-med>img{object-position:72% 50%}
+.hero-art{flex:1.3 1 380px}
+.issue .covers .art-cover__title{font-size:11.5cqw}
+.issue .covers{gap:18px}
+.issue .covers .art-cover{flex:1 1 0}
+@media(max-width:700px){
+ .hero .wrap{display:flex;flex-direction:column}
+ .hero-art{order:-1;width:100%}
+ .hero-copy{order:1}
+ body{padding-bottom:96px}
+}
+
+
+/* v3 med cover legibility + bigger hero covers */
+.cov-med .art-cover__shade,.cov-med-card .art-cover__shade{background:linear-gradient(180deg,rgba(10,32,44,.78),rgba(10,32,44,.35) 42%,transparent 62%,rgba(10,32,44,.55))!important}
+.cov-med .art-cover__title,.cov-med-card .art-cover__title{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.65)}
+.cov-med .art-cover__kicker,.cov-med-card .art-cover__kicker{background:#0e4d64;color:#fff;padding:.35em .9em;border-radius:99px}
+.cov-med .art-cover__author,.cov-med-card .art-cover__author{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+@media(min-width:701px){.hero-art{flex:1.45 1 420px}.issue .covers{gap:20px}}
+@media(max-width:700px){.issue .covers{gap:10px}.issue .covers .art-cover__title{font-size:12.5cqw}}
+
+/* v3 crop differentiation hero vs card */
+.cards .cov-desserts>img{object-position:20% 80%}
+.cards .cov-healthy>img{object-position:85% 20%}
+
+/* ===== art-pilot-v4 mobile hero: one large readable cover ===== */
+@media(max-width:700px){
+ .hero{padding-top:14px}
+ .issue .covers{justify-content:center}
+ .issue .covers .art-cover{display:none}
+ .issue .covers .art-cover:first-child{display:block;flex:0 1 300px;width:min(80vw,300px)}
+ .issue .covers .art-cover:first-child .art-cover__title{font-size:34px}
+ .hero-art figcaption{font-size:14px;line-height:1.7}
+}
+
+/* ===== sample font variety: each cover its own typeface ===== */
+.cov-med .art-cover__title,.cov-med-card .art-cover__title{font-family:'Markazi Text',serif;font-weight:700;font-size:clamp(26px,14cqw,52px);line-height:1.22;letter-spacing:0}
+.cov-med .art-cover__kicker,.cov-med-card .art-cover__kicker{font-family:'Markazi Text',serif;font-weight:600;font-size:clamp(13px,5cqw,18px);letter-spacing:0;background:transparent;border-block:1px solid rgba(255,248,230,.8);border-radius:0;padding:.1em .8em}
+.cov-med .art-cover__author,.cov-med-card .art-cover__author{font-family:'Markazi Text',serif;font-weight:600;font-size:clamp(13px,5.4cqw,19px)}
+.cov-med .art-cover__text::before,.cov-med-card .art-cover__text::before{content:"";position:absolute;inset:4.2% 5%;border:1px solid rgba(255,248,230,.5);pointer-events:none}
+.cov-med .art-cover__rule,.cov-med-card .art-cover__rule{width:22%;height:1px;opacity:.9}
+[lang=en] .cov-med .art-cover__title,[lang=en] .cov-med-card .art-cover__title{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(23px,11.5cqw,44px);line-height:1.12;letter-spacing:-.01em}
+[lang=en] .cov-med .art-cover__kicker,[lang=en] .cov-med-card .art-cover__kicker{font-family:'Fraunces',serif;font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:clamp(10px,3.8cqw,14px)}
+[lang=en] .cov-med .art-cover__author,[lang=en] .cov-med-card .art-cover__author{font-family:'Fraunces',serif;font-style:italic;font-weight:600}
+.cov-healthy .art-cover__title{font-family:'Harmattan',sans-serif;font-weight:700;font-size:clamp(27px,13.5cqw,50px);line-height:1.18;letter-spacing:0}
+.cov-healthy .art-cover__kicker{font-family:'Harmattan',sans-serif;font-weight:700;font-size:clamp(14px,5.6cqw,20px);letter-spacing:0;transform:rotate(-2deg)}
+.cov-healthy .art-cover__rule{width:24%;height:6px;transform:skewX(-18deg);border-radius:0}
+.cov-healthy .art-cover__author{font-family:'Harmattan',sans-serif;font-weight:700;font-size:clamp(14px,5.8cqw,20px)}
+[lang=en] .cov-healthy .art-cover__title{font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(22px,11cqw,42px);line-height:1.14;text-transform:uppercase;letter-spacing:.015em}
+[lang=en] .cov-healthy .art-cover__kicker{font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:clamp(10px,4cqw,15px)}
+[lang=en] .cov-healthy .art-cover__author{font-family:'Oswald',sans-serif;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:clamp(10px,4.2cqw,15px)}
+.cov-desserts .art-cover__title{font-family:'Marhey',sans-serif;font-weight:700;font-size:clamp(26px,13.5cqw,50px);line-height:1.3;letter-spacing:0;transform:rotate(-2deg)}
+.cov-desserts .art-cover__kicker{font-family:'Marhey',sans-serif;font-weight:600;font-size:clamp(13px,5.4cqw,19px);letter-spacing:0}
+.cov-desserts .art-cover__rule{width:40%;height:0;background:none;border-top:4px dotted #f0c46a;border-radius:0;opacity:1}
+.cov-desserts .art-cover__author{font-family:'Marhey',sans-serif;font-weight:600;font-size:clamp(13px,5.4cqw,19px);border-radius:60% 40% 55% 45%/70% 60% 40% 30%}
+[lang=en] .cov-desserts .art-cover__title{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(21px,10.5cqw,40px);line-height:1.4;transform:rotate(-3deg)}
+[lang=en] .cov-desserts .art-cover__kicker{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(12px,4.8cqw,18px);letter-spacing:0;line-height:1.7;padding-top:.2em}
+[lang=en] .cov-desserts .art-cover__author{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(11px,4.6cqw,17px)}
+.cards .book h3{font-family:'Cairo','Tajawal',sans-serif;font-weight:800;font-size:26px;line-height:1.45}
+[lang=en] .cards .book h3{font-size:24px;line-height:1.35}
+.cov-healthy .art-cover__title{text-shadow:0 2px 18px rgba(20,32,10,.75),0 1px 3px rgba(20,32,10,.8)}
+.cov-healthy .art-cover__kicker,.cov-healthy .art-cover__author{background:rgba(24,38,14,.72);color:#fff8e6;border-radius:999px;padding:.18em 1em .34em;text-shadow:none}
+
+
+/* ===== repair-visual: hero cover titles on contrast pills ===== */
+.cov-healthy .art-cover__title{background:rgba(255,252,244,.94);border-radius:16px;padding:.08em .45em .24em;text-shadow:none;box-shadow:0 6px 20px rgba(23,61,34,.3);font-size:clamp(25px,12.5cqw,47px)}
+.cov-med .art-cover__title,.cov-med-card .art-cover__title{background:rgba(9,38,52,.62);border-radius:16px;padding:.1em .5em .26em;box-shadow:0 6px 20px rgba(4,24,34,.45)}
+.cov-med .art-cover__shade,.cov-med-card .art-cover__shade{background:linear-gradient(180deg,rgba(10,32,44,.72),rgba(10,32,44,.28) 46%,transparent 66%,rgba(10,32,44,.55))!important}
+.cov-desserts .art-cover__title{text-shadow:0 2px 16px rgba(30,14,4,.8),0 1px 4px rgba(30,14,4,.85)}
+a[href^='mailto:']{display:inline-flex;align-items:center;min-height:44px;padding:4px 6px}
+
+
+/* repair-visual round2: healthy title fits its pill */
+.cov-healthy .art-cover__title{max-width:94%;box-sizing:border-box}
+[lang=en] .cov-healthy .art-cover__title{font-size:clamp(19px,10cqw,38px)}
 </style>
 <script type="application/ld+json">
 {
@@ -265,6 +394,7 @@ footer ul{list-style:none;margin:0;padding:0}
  ]
 }
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sales900m.github.io/pro-landing-pages/en/"}, {"@type": "ListItem", "position": 2, "name": "World Table Package — Global Recipes, Diet and Healthy Food Books", "item": "https://sales900m.github.io/pro-landing-pages/products/recipes-diet-books/en/"}]}</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
@@ -303,9 +433,9 @@ footer ul{list-style:none;margin:0;padding:0}
 </div>
 <figure class="hero-art issue">
 <div class="covers">
-<img src="../../../assets/img/recipes-diet-books/cover-med-en.webp" width="800" height="1131" alt="Sample cover of “The Mediterranean Table”: lemon and herb salmon before the sea and a sailboat">
-<img class="drop" src="../../../assets/img/recipes-diet-books/cover-asian-en.webp" width="800" height="1131" alt="Sample cover of “Flavours of Asia”: a noodle bowl with eggs, sesame and red lanterns">
-<img src="../../../assets/img/recipes-diet-books/cover-fresh-en.webp" width="800" height="1131" alt="Sample cover of “A Balanced Plate Every Day”: a green salad bowl with avocado, egg and tomatoes">
+<div class="art-cover art-cover--light cov-med"><img src="../../../assets/artwork/v3/med-table.webp" width="1004" height="748" alt="Cover of “The Mediterranean Table”: a grilled salmon bowl with avocado, lemon and herbs on a bright table with the title above" fetchpriority="high"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">RECIPE BOOK</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">The Mediterranean Table</span><span class="art-cover__author">Healthy recipes from world kitchens</span></span></div>
+<div class="art-cover cov-desserts drop"><img src="../../../assets/artwork/samples/recipes-desserts-cover.webp" width="800" height="1200" loading="lazy" alt="Cover of “Home Desserts &amp; Baking”: a layered honey cake, croissants, cinnamon rolls and berries on a warm wooden table with the title above"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">DESSERTS &amp; BAKING</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">Home Desserts &amp; Baking</span><span class="art-cover__author">Cakes, croissants &amp; cinnamon rolls</span></span></div>
+<div class="art-cover cov-healthy"><img src="../../../assets/artwork/samples/recipes-healthy-cover.webp" width="800" height="1200" loading="lazy" alt="Cover of “A Balanced Plate Every Day”: a grilled chicken, quinoa, avocado and greens bowl beside a green smoothie on a bright table with the title above"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">HEALTHY DIET</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">A Balanced Plate Every Day</span><span class="art-cover__author">Meal plans &amp; shopping lists</span></span></div>
 </div>
 <figcaption>Illustrative sample covers from inside the package, each kitchen with its own visual identity; the package includes Arabic and English editions of every book</figcaption>
 </figure>
@@ -334,29 +464,29 @@ footer ul{list-style:none;margin:0;padding:0}
 
 <section class="alt"><div class="wrap">
 <p class="kicker">What you receive</p>
-<h2>Sample covers from inside the package</h2>
+<h2>Samples from inside the package: covers and pages</h2>
 <p class="sec-lede">Not one crowded book trying to do everything, but three that complete each other, in A4 PDF format, each at least 50 pages, and each in two editions — Arabic and English — six files in total. One for inspiration and travelling by flavour, one for weekly organisation, and one for ordinary days when a balanced plate is wanted without a long performance.</p>
 <div class="cards">
 <article class="book">
-<img src="../../../assets/img/recipes-diet-books/cover-med-en.webp" width="800" height="1131" alt="Cover of the World Kitchen recipe book — illustrative sample in English" loading="lazy">
+<div class="art-cover cov-med-card"><img src="../../../assets/artwork/v3/med-table.webp" width="1004" height="748" loading="lazy" alt="Cover of Mediterranean Table: overhead Mediterranean table with grilled fish, olives, hummus and flatbread on blue-and-white tiles with the cover title above it"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">Recipe book</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">Mediterranean Table</span><span class="art-cover__author">Healthy recipes from world kitchens</span></span></div>
 <div class="body"><span class="en-name">Mediterranean Table</span>
 <h3>“The Mediterranean Table” from the World Kitchen book</h3>
 <p>A cooking tour across continents and celebrated cuisines, with mains, soups, salads and desserts that carry the signature of their homelands, plus a short introduction to the spirit and staple ingredients of each kitchen.</p>
 <ul><li>Dishes from many cuisines in one book</li><li>Recipe cards with ordered ingredients and steps</li><li>Serving ideas for family and guests</li></ul><span class="spec">A4 PDF file · at least 50 pages · Arabic and English editions</span>
 </div></article>
 <article class="book">
-<img src="../../../assets/img/recipes-diet-books/cover-fresh-en.webp" width="800" height="1131" alt="Cover of the balanced meal plans and shopping lists book — illustrative sample in English" loading="lazy">
+<div class="art-cover cov-healthy"><img src="../../../assets/artwork/samples/recipes-healthy-cover.webp" width="800" height="1200" loading="lazy" alt="Cover of “A Balanced Plate Every Day”: a grilled chicken, quinoa, avocado and greens bowl beside a green smoothie on a bright table with the title above"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">HEALTHY DIET</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">A Balanced Plate Every Day</span><span class="art-cover__author">Meal plans &amp; shopping lists</span></span></div>
 <div class="body"><span class="en-name">Balanced Plate</span>
 <h3>“A Balanced Plate Every Day” from the meal-plan and wholesome-food books</h3>
 <p>General weekly plans that spread meals across the week with a balanced mix of elements, so you shop once and know in advance what you will cook each day, without exhausting last-minute decisions.</p>
 <ul><li>Meals distributed across the week</li><li>One combined shopping list per plan</li><li>General guidance on balancing the daily plate</li></ul><span class="spec">A4 PDF file · at least 50 pages · Arabic and English editions</span>
 </div></article>
 <article class="book">
-<img src="../../../assets/img/recipes-diet-books/cover-asian-en.webp" width="800" height="1131" alt="Cover of the everyday healthy-food book — illustrative sample in English" loading="lazy">
-<div class="body"><span class="en-name">Flavours of Asia</span>
-<h3>“Flavours of Asia” from the World Kitchen book</h3>
-<p>A warm noodle bowl under red lanterns: Asian dishes balancing sweet, sour and heat, with clear recipe cards and swaps for ingredients that are hard to find locally.</p>
-<ul><li>Ramen, noodles and aromatic soups</li><li>Balancing flavours step by step</li><li>Practical swaps for rare ingredients</li></ul><span class="spec">A4 PDF file · at least 50 pages · Arabic and English editions</span>
+<div class="art-cover cov-desserts"><img src="../../../assets/artwork/samples/recipes-desserts-cover.webp" width="800" height="1200" loading="lazy" alt="Cover of “Home Desserts &amp; Baking”: a layered honey cake, croissants, cinnamon rolls and berries on a warm wooden table with the title above"><span class="art-cover__shade" aria-hidden="true"></span><span class="art-cover__text"><span class="art-cover__kicker">DESSERTS &amp; BAKING</span><span class="art-cover__rule" aria-hidden="true"></span><span class="art-cover__title">Home Desserts &amp; Baking</span><span class="art-cover__author">Cakes, croissants &amp; cinnamon rolls</span></span></div>
+<div class="body"><span class="en-name">Desserts &amp; Baking</span>
+<h3>“Home Desserts &amp; Baking” from the World Kitchen book</h3>
+<p>A layered honey cake, golden croissants and cinnamon rolls: desserts and bakes from world kitchens with clear steps and precise quantities that work in a home oven.</p>
+<ul><li>Cakes and Eastern and Western desserts</li><li>Morning bakes step by step</li><li>Practical swaps for rare ingredients</li></ul><span class="spec">A4 PDF file · at least 50 pages · Arabic and English editions</span>
 </div></article>
 </div>
 <p class="spec-note"><strong>Book languages:</strong> the package includes both the Arabic and the English edition of each of the three books — six A4 PDF files in total, each at least 50 pages. The covers and pages shown on this page are illustrative samples from inside the books.</p>
@@ -468,8 +598,8 @@ footer ul{list-style:none;margin:0;padding:0}
 <p>That is how a small, practical kitchen shelf takes shape, one that serves the recipes in the package, instead of buying one expensive item for a single recipe and forgetting it in the cupboard.</p>
 </div>
 <figure>
-<img class="framed" src="../../../assets/img/recipes-diet-books/hero-en.webp" width="1400" height="1000" alt="Illustrative mockup of the package's three book covers on a shelf" loading="lazy">
-<figcaption>Illustrative covers of the three books in distinct identities: Mediterranean, Asian and wholesome</figcaption>
+<img class="framed framed-food" src="../../../assets/artwork/v3/soup.webp" width="1004" height="748" loading="lazy" alt="Steaming bowl of golden lentil soup with toasted bread and lemon — illustrative example of the food photography inside the books">
+<figcaption>A spread from the World Kitchen book — an illustrative sample of the photography inside the books</figcaption>
 </figure>
 </div></section>
 
